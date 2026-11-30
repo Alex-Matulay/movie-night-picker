@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source": "curated",
   "titles": [
     {
@@ -2667,277 +2667,6 @@
       "violence": false,
       "romanceCentral": false,
       "desc": "Three branches of one sprawling family, eleven seasons of reliable laughs. Easy to drop in anywhere."
-    },
-    {
-      "title": "The Phoenix's Other Self",
-      "type": "series",
-      "year": 2026,
-      "genres": [
-        "drama"
-      ],
-      "runtime": 12,
-      "rating": 7,
-      "language": "other",
-      "desc": "A princess and an assassin uncover a shocking sisterhood, overcome betrayal, and join forces before finding freedom together.",
-      "moods": [
-        "feels"
-      ],
-      "tone": "medium",
-      "pace": "normal",
-      "violence": false,
-      "romanceCentral": false,
-      "source": "auto",
-      "added": "2026-08-31"
-    },
-    {
-      "title": "Summertime",
-      "type": "series",
-      "year": 2026,
-      "genres": [
-        "romance"
-      ],
-      "runtime": 21,
-      "rating": 7,
-      "language": "other",
-      "desc": "Cha Do-hyeon and Yeo Eun-ho are neighbors and best friends who have grown up together, inseparable for 19 years. Eun-ho has always believed they are closer than family, never…",
-      "moods": [
-        "feels"
-      ],
-      "tone": "medium",
-      "pace": "normal",
-      "violence": false,
-      "romanceCentral": true,
-      "source": "auto",
-      "added": "2026-08-31"
-    },
-    {
-      "title": "One-Room TA",
-      "type": "series",
-      "year": 2026,
-      "genres": [
-        "romance"
-      ],
-      "runtime": 10,
-      "rating": 7,
-      "language": "other",
-      "desc": "When college student Uyun meets the quiet and introverted TA Jinhyeong, he immediately asks him out, saying he wants to get to know him more. After just three days of dating,…",
-      "moods": [
-        "feels"
-      ],
-      "tone": "medium",
-      "pace": "normal",
-      "violence": false,
-      "romanceCentral": true,
-      "source": "auto",
-      "added": "2026-08-31"
-    },
-    {
-      "title": "Toda la verdad de mis mentiras",
-      "type": "series",
-      "year": 2026,
-      "genres": [
-        "drama",
-        "comedy",
-        "romance"
-      ],
-      "runtime": 37,
-      "rating": 7,
-      "language": "other",
-      "desc": "Two roommates find their friendship tested by unspoken feelings during a road trip in this \"light, refreshing and entertaining\" rom-com hailed by Woman.",
-      "moods": [
-        "feels",
-        "laugh"
-      ],
-      "tone": "light",
-      "pace": "fast",
-      "violence": false,
-      "romanceCentral": true,
-      "source": "auto",
-      "added": "2026-08-31"
-    },
-    {
-      "title": "Mousetrap",
-      "type": "series",
-      "year": 2026,
-      "genres": [
-        "crime",
-        "thriller",
-        "mystery"
-      ],
-      "runtime": 57,
-      "rating": 7,
-      "language": "other",
-      "desc": "A reclusive writer wakes to find his identity stolen — and must ally with a ruthless loan shark to reclaim his life from a man known as \"The Rat.\"",
-      "moods": [
-        "thrill",
-        "think"
-      ],
-      "tone": "heavy",
-      "pace": "fast",
-      "violence": true,
-      "romanceCentral": false,
-      "source": "auto",
-      "added": "2026-08-31"
-    },
-    {
-      "title": "Brutalt brorskap: Oslo",
-      "type": "series",
-      "year": 2026,
-      "genres": [
-        "crime"
-      ],
-      "runtime": 38,
-      "rating": 7,
-      "language": "other",
-      "desc": "A rare insight into the environments that shaped Norway: the wars between the men who ruled the streets, the headlines that dominated the media, and the lives that were lost.",
-      "moods": [
-        "thrill"
-      ],
-      "tone": "heavy",
-      "pace": "normal",
-      "violence": true,
-      "romanceCentral": false,
-      "source": "auto",
-      "added": "2026-08-31"
-    },
-    {
-      "title": "Fragments of Truth",
-      "type": "series",
-      "year": 2026,
-      "genres": [
-        "drama",
-        "crime"
-      ],
-      "runtime": 45,
-      "rating": 7,
-      "language": "other",
-      "desc": "Orphaned at a young age, Han Ning loses his sister in a bizarre kidnapping case. Determined to seek justice, he becomes a detective, using his natural profiling talent to catch…",
-      "moods": [
-        "feels",
-        "thrill"
-      ],
-      "tone": "heavy",
-      "pace": "normal",
-      "violence": true,
-      "romanceCentral": false,
-      "source": "auto",
-      "added": "2026-09-07"
-    },
-    {
-      "title": "Khom Khlang",
-      "type": "series",
-      "year": 2026,
-      "genres": [
-        "drama",
-        "romance",
-        "mystery"
-      ],
-      "runtime": 45,
-      "rating": 7,
-      "language": "other",
-      "desc": "Bulan, a woman with a mysterious aura, crosses paths with Peem, a police officer desperate to solve a case for which the law offers no answers. Recommended as the only one capable…",
-      "moods": [
-        "feels",
-        "think",
-        "thrill"
-      ],
-      "tone": "medium",
-      "pace": "normal",
-      "violence": false,
-      "romanceCentral": true,
-      "source": "auto",
-      "added": "2026-09-07"
-    },
-    {
-      "title": "Colisión",
-      "type": "series",
-      "year": 2026,
-      "genres": [
-        "drama",
-        "romance"
-      ],
-      "runtime": 45,
-      "rating": 7,
-      "language": "other",
-      "desc": "A family crisis forces a mother and daughter with opposing worldviews into fierce conflict. As they each fight to defend their own truth, a buried secret from the past threatens…",
-      "moods": [
-        "feels"
-      ],
-      "tone": "medium",
-      "pace": "normal",
-      "violence": false,
-      "romanceCentral": true,
-      "source": "auto",
-      "added": "2026-09-07"
-    },
-    {
-      "title": "The Long Watch",
-      "type": "series",
-      "year": 2026,
-      "genres": [
-        "drama"
-      ],
-      "runtime": 45,
-      "rating": 7,
-      "language": "other",
-      "desc": "A major leak case around the turn of the century strikes at the heart of cross-strait dynamics, masking a sharp battle between foreign operatives and our own forces along the…",
-      "moods": [
-        "feels"
-      ],
-      "tone": "medium",
-      "pace": "normal",
-      "violence": false,
-      "romanceCentral": false,
-      "source": "auto",
-      "added": "2026-09-07"
-    },
-    {
-      "title": "A Tale Of Two Cities",
-      "type": "series",
-      "year": 2026,
-      "genres": [
-        "drama",
-        "history"
-      ],
-      "runtime": 60,
-      "rating": 7,
-      "language": "en",
-      "desc": "London, 1782. Tensions run high in the war between France and Britain. A young woman, Lucie Manette has her life upended when she receives a message from Paris - her father,…",
-      "moods": [
-        "feels",
-        "think"
-      ],
-      "tone": "medium",
-      "pace": "normal",
-      "violence": false,
-      "romanceCentral": false,
-      "source": "auto",
-      "added": "2026-09-07"
-    },
-    {
-      "title": "Marble Hall Murders",
-      "type": "series",
-      "year": 2026,
-      "genres": [
-        "drama",
-        "crime",
-        "mystery"
-      ],
-      "runtime": 60,
-      "rating": 7,
-      "language": "en",
-      "desc": "Susan Ryeland, is a book editor who all too often finds herself involved in baffling murders. Returning to England, she is reluctantly drawn into a new Atticus Pünd mystery, this…",
-      "moods": [
-        "feels",
-        "thrill",
-        "think"
-      ],
-      "tone": "heavy",
-      "pace": "normal",
-      "violence": true,
-      "romanceCentral": false,
-      "source": "auto",
-      "added": "2026-09-07"
     },
     {
       "title": "Narumi's Week at Work",
@@ -6051,6 +5780,272 @@
       "romanceCentral": true,
       "source": "auto",
       "added": "2026-11-23"
+    },
+    {
+      "title": "The Melody of Love",
+      "type": "series",
+      "year": 2026,
+      "genres": [
+        "drama",
+        "romance"
+      ],
+      "runtime": 45,
+      "rating": 7,
+      "language": "other",
+      "desc": "Disguising her true identity as the most powerful musician, Yue Yangyang finds herself caught in a battle of wits with Shao Yi, an undercover musical spirit and her longtime…",
+      "moods": [
+        "feels"
+      ],
+      "tone": "medium",
+      "pace": "normal",
+      "violence": false,
+      "romanceCentral": true,
+      "source": "auto",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "Aerial Thailand",
+      "type": "series",
+      "year": 2026,
+      "genres": [
+        "nature",
+        "travel",
+        "history"
+      ],
+      "runtime": 60,
+      "rating": 7,
+      "language": "en",
+      "desc": "Aerial Thailand is a 2026 Smithsonian Channel documentary series that explores Thailand's geography, history, and culture from above.",
+      "moods": [
+        "think"
+      ],
+      "tone": "medium",
+      "pace": "normal",
+      "violence": false,
+      "romanceCentral": false,
+      "source": "auto",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "Wintertime",
+      "type": "series",
+      "year": 2026,
+      "genres": [
+        "drama",
+        "romance"
+      ],
+      "runtime": 45,
+      "rating": 7,
+      "language": "other",
+      "desc": "Nine years after their last encounter, Koo Seung Hyeok and Kwon I Hyeon unexpectedly reunite at Nexus, a nightclub linked to organized crime. Seung Hyeok, now the club manager,…",
+      "moods": [
+        "feels"
+      ],
+      "tone": "medium",
+      "pace": "normal",
+      "violence": false,
+      "romanceCentral": true,
+      "source": "auto",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "Rising Turbulence",
+      "type": "series",
+      "year": 2026,
+      "genres": [
+        "drama",
+        "mystery"
+      ],
+      "runtime": 35,
+      "rating": 7,
+      "language": "other",
+      "desc": "Six major cases involving organized crime erupt in succession. Interest groups at home and abroad move along the trail, quietly jockeying for position. Undercover officer Tang…",
+      "moods": [
+        "feels",
+        "think",
+        "thrill"
+      ],
+      "tone": "medium",
+      "pace": "normal",
+      "violence": false,
+      "romanceCentral": false,
+      "source": "auto",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "Taiping Town: The Jovial Detective",
+      "type": "series",
+      "year": 2026,
+      "genres": [
+        "drama",
+        "comedy"
+      ],
+      "runtime": 20,
+      "rating": 7,
+      "language": "other",
+      "desc": "Sharp-tongued Inspector Lu Jingyuan is demoted to Taiping Town, where he finds himself in charge of four wildly different policewomen: a rigid, overly righteous heiress, a…",
+      "moods": [
+        "feels",
+        "laugh"
+      ],
+      "tone": "light",
+      "pace": "fast",
+      "violence": false,
+      "romanceCentral": false,
+      "source": "auto",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "Alan Carr's Great Big Bucket List",
+      "type": "series",
+      "year": 2026,
+      "genres": [
+        "comedy"
+      ],
+      "runtime": 45,
+      "rating": 7,
+      "language": "en",
+      "desc": "Alan Carr's Great Big Bucket List pairs Alan Carr with his comic friends, including Jack Dee, Tom Allen and Joanne McNally and more, sending them on a mission to road-test the…",
+      "moods": [
+        "laugh"
+      ],
+      "tone": "light",
+      "pace": "fast",
+      "violence": false,
+      "romanceCentral": false,
+      "source": "auto",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "Expediente Linares",
+      "type": "series",
+      "year": 2026,
+      "genres": [
+        "crime",
+        "fantasy"
+      ],
+      "runtime": 53,
+      "rating": 7,
+      "language": "other",
+      "desc": "In 1990s Madrid, an abandoned palace becomes the center of a media firestorm amid reports of unexplainable paranormal phenomena.",
+      "moods": [
+        "thrill",
+        "escape"
+      ],
+      "tone": "heavy",
+      "pace": "normal",
+      "violence": true,
+      "romanceCentral": false,
+      "source": "auto",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "Sztuka oszustwa",
+      "type": "series",
+      "year": 2026,
+      "genres": [
+        "crime"
+      ],
+      "runtime": 51,
+      "rating": 7,
+      "language": "other",
+      "desc": "An investigation into the case of Joanna Segelström, who was accused of running a pyramid scheme under the guise of an art gallery empire.",
+      "moods": [
+        "thrill"
+      ],
+      "tone": "heavy",
+      "pace": "normal",
+      "violence": true,
+      "romanceCentral": false,
+      "source": "auto",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "Den forbandede dyrepark",
+      "type": "series",
+      "year": 2026,
+      "genres": [
+        "crime"
+      ],
+      "runtime": 48,
+      "rating": 7,
+      "language": "other",
+      "desc": "This documentary explores the dark history of Denmark's Næstved Zoo, a center of gang activity, animal trafficking, drugs – and murder.",
+      "moods": [
+        "thrill"
+      ],
+      "tone": "heavy",
+      "pace": "normal",
+      "violence": true,
+      "romanceCentral": false,
+      "source": "auto",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "The Team: Michigan Football",
+      "type": "series",
+      "year": 2026,
+      "genres": [
+        "sports"
+      ],
+      "runtime": 90,
+      "rating": 7,
+      "language": "en",
+      "desc": "Featuring never-before-seen footage and firsthand accounts from Michigan greats including Fox NFL lead analyst and seven-time Super Bowl champion Tom Brady, legendary coach Jim…",
+      "moods": [
+        "escape"
+      ],
+      "tone": "medium",
+      "pace": "normal",
+      "violence": false,
+      "romanceCentral": false,
+      "source": "auto",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "Сталин",
+      "type": "series",
+      "year": 2026,
+      "genres": [
+        "drama",
+        "history"
+      ],
+      "runtime": 50,
+      "rating": 7,
+      "language": "other",
+      "desc": "The end of the Great Patriotic War, the beginning of the Cold war with the West, the nuclear race and the struggle for power in closed cabinets — how were the decisions that…",
+      "moods": [
+        "feels",
+        "think"
+      ],
+      "tone": "medium",
+      "pace": "normal",
+      "violence": false,
+      "romanceCentral": false,
+      "source": "auto",
+      "added": "2026-11-30"
+    },
+    {
+      "title": "The Story Untold",
+      "type": "series",
+      "year": 2026,
+      "genres": [
+        "drama",
+        "romance"
+      ],
+      "runtime": 45,
+      "rating": 7,
+      "language": "other",
+      "desc": "Adapted from Twentine's novel The Story Untold, the drama follows Yang Zhao, an art restorer haunted by childhood trauma. She has long believed that her emotional wounds will…",
+      "moods": [
+        "feels"
+      ],
+      "tone": "medium",
+      "pace": "normal",
+      "violence": false,
+      "romanceCentral": true,
+      "source": "auto",
+      "added": "2026-11-30"
     }
   ]
 }
